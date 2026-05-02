@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+message AllianceActivityInfo {
+  int32 activity_id = 1;
+  string state = 2;
+  string reward = 3;
+}

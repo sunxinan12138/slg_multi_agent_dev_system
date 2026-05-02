@@ -1,0 +1,9 @@
+{
+  "states": [
+    "PREPARE",
+    "OPEN",
+    "SETTLEMENT",
+    "CLOSED"
+  ],
+  "defaultState": "PREPARE"
+}
